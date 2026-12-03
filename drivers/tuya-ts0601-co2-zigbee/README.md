@@ -3,6 +3,11 @@
 SmartThings Edge driver for the Tuya TS0601 Zigbee sensor reporting
 manufacturer `_TZE204_3ejwxpmu`.
 
+![Tuya TS0601 CO2 Zigbee sensor](../../docs/images/tuya-ts0601-co2-device.jpg)
+
+The device has a black square body with a red LED display that shows CO2 in
+ppm, and a ventilation grille on the side.
+
 The driver handles Tuya EF00 reports for:
 
 | Measurement | Tuya datapoint | Conversion |
